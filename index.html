@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frostbr00 — Verão & Games</title>
+<meta name="description" content="Página pessoal de Frostbr00: perfil Steam, jogos favoritos e boas vibrações de verão.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌴</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER / NAV ===== -->
+<header class="site-header" id="topo">
+  <div class="container header-inner">
+    <a href="#topo" class="logo">Frost<span>br00</span></a>
+
+    <nav class="nav" id="navMenu">
+      <a href="#sobre">Sobre</a>
+      <a href="#steam">Perfil Steam</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#verao">Verão</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="palm palm-left" aria-hidden="true">🌴</div>
+  <div class="palm palm-right" aria-hidden="true">🌴</div>
+
+  <div class="container hero-content">
+    <p class="hero-kicker">🎮 Gamer • 🌴 Verão o ano todo</p>
+    <h1 class="hero-title">FROSTBR<span class="accent">00</span></h1>
+    <p class="hero-subtitle" id="typedText"></p>
+
+    <div class="social-buttons">
+      <a class="btn btn-steam" href="https://steamcommunity.com/id/Frostbr00/" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.86 2 2.66 5.85 2.06 10.83l5.42 2.24a2.86 2.86 0 0 1 1.62-.5c.15 0 .3.01.44.03l2.41-3.49v-.05a3.59 3.59 0 0 1 3.59-3.59 3.59 3.59 0 0 1 0 7.18h-.08l-3.44 2.46c0 .12.02.25.02.37a2.87 2.87 0 0 1-5.68.62L2 14.28C2.9 18.68 6.94 22 11.75 22c5.56 0 10.06-4.5 10.06-10.06C21.81 6.38 17.31 2 12 2zM7.72 16.9l-1.24-.51a2.15 2.15 0 0 0 1.98 1.3 2.16 2.16 0 0 0 2.16-2.16c0-.4-.11-.77-.3-1.09l-1.28-.53a1.3 1.3 0 0 0-.42-.07 1.29 1.29 0 0 0-1.29 1.29 1.29 1.29 0 0 0 .39.86zm8.53-6.4a2.4 2.4 0 1 1 0-4.8 2.4 2.4 0 0 1 0 4.8zm0-.85a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1z"/></svg>
+        Perfil Steam
+      </a>
+      <a class="btn btn-discord" href="https://discord.gg/Q8rTmxxwt4" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.32 5.36A18.9 18.9 0 0 0 15.7 4a13.9 13.9 0 0 0-.63 1.28 17.5 17.5 0 0 0-5.14 0A13.4 13.4 0 0 0 9.3 4a18.8 18.8 0 0 0-4.63 1.37C1.9 9.1 1.18 12.75 1.54 16.34a19 19 0 0 0 5.78 2.9c.47-.63.88-1.31 1.23-2.02a12.3 12.3 0 0 1-1.94-.92c.16-.12.32-.24.48-.37a13.6 13.6 0 0 0 11.62 0c.16.13.32.25.48.37a12.3 12.3 0 0 1-1.95.93c.35.71.76 1.39 1.23 2.02a18.9 18.9 0 0 0 5.79-2.9c.43-4.15-.66-7.77-2.94-10.99zM8.68 14.1c-.98 0-1.78-.9-1.78-2s.79-2 1.78-2 1.8.9 1.78 2c0 1.1-.79 2-1.78 2zm6.64 0c-.98 0-1.78-.9-1.78-2s.79-2 1.78-2 1.79.9 1.78 2c0 1.1-.79 2-1.78 2z"/></svg>
+        Entrar no Discord
+      </a>
+      <a class="btn btn-insta" href="https://www.instagram.com/frostbr00_/" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07c-1.28.06-2.15.26-2.91.56a5.9 5.9 0 0 0-2.13 1.38A5.9 5.9 0 0 0 .63 4.14c-.3.76-.5 1.63-.56 2.91C0 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.67.66 1.34 1.07 2.13 1.38.76.3 1.63.5 2.91.56C8.33 24 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.38 5.9 5.9 0 0 0 1.38-2.13c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.13A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.63-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+        Instagram
+      </a>
+    </div>
+  </div>
+
+  <a href="#sobre" class="scroll-cue" aria-label="Rolar para baixo">↓</a>
+</section>
+
+<!-- ===== SOBRE ===== -->
+<section id="sobre" class="section sobre">
+  <div class="container split">
+    <div class="split-media reveal">
+      <img src="assets/img/setup-pc.jpg" alt="Setup gamer de Frostbr00" loading="lazy">
+      <span class="tag-badge">🖥️ Meu setup</span>
+    </div>
+    <div class="split-text reveal">
+      <p class="eyebrow">Sobre mim</p>
+      <h2>Oi, eu sou o <span class="accent">Abner</span> — na internet, <span class="accent">Frostbr00</span> 🌴🎮</h2>
+      <p>
+        Sou um gamer brasileiro apaixonado por partidas em squad, corridas de rally e explorar
+        galáxias inteiras sem sair de casa. Curto tanto a adrenalina de um round decisivo de
+        <strong> Counter-Strike 2</strong> quanto o clima tranquilo de sobrevivência em
+        <strong> Rust</strong> ou uma boa história em <strong>Red Dead Redemption 2</strong>.
+      </p>
+      <p>
+        Fora dos jogos, sou fã de sol, piscina e dias de verão — por isso esse cantinho junta as
+        duas coisas que mais curto: <strong>boas vibrações de verão</strong> e
+        <strong>muitas horas de jogo</strong>.
+      </p>
+      <ul class="mini-stats">
+        <li><strong>Steam ID</strong><span>Frostbr00</span></li>
+        <li><strong>Região</strong><span>Brasil 🇧🇷</span></li>
+        <li><strong>Modo favorito</strong><span>Multiplayer / Squad</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PERFIL STEAM ===== -->
+<section id="steam" class="section steam-card-section">
+  <div class="container">
+    <p class="eyebrow center">Perfil oficial</p>
+    <h2 class="center reveal">Bora jogar? Me chama na <span class="accent">Steam</span></h2>
+
+    <div class="steam-card reveal">
+      <div class="steam-card-glow"></div>
+      <div class="steam-avatar">🎮</div>
+      <div class="steam-info">
+        <h3>Frostbr00</h3>
+        <p class="steam-status"><span class="dot"></span> Disponível para squad</p>
+        <p class="steam-desc">Perfil público na Steam com conquistas, capturas de tela e jogos favoritos.
+        Visite para ver o histórico completo e mandar um convite de amizade.</p>
+        <a class="btn btn-steam btn-lg" href="https://steamcommunity.com/id/Frostbr00/" target="_blank" rel="noopener noreferrer">
+          Ver perfil na Steam →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALERIA DE JOGOS ===== -->
+<section id="jogos" class="section jogos">
+  <div class="container">
+    <p class="eyebrow center">Galeria</p>
+    <h2 class="center reveal">Jogos favoritos</h2>
+    <p class="section-sub center reveal">Alguns momentos direto das minhas partidas.</p>
+
+    <div class="games-grid">
+      <article class="game-card reveal">
+        <img src="assets/img/rust-amigos.jpg" alt="Explorando com o esquadrão em Rust" loading="lazy">
+        <div class="game-card-body">
+          <h3>Rust</h3>
+          <p>Sobrevivência, base e squad — nunca é tranquilo.</p>
+        </div>
+      </article>
+
+      <article class="game-card reveal">
+        <img src="assets/img/nms-criatura.jpg" alt="Criatura alienígena em No Man's Sky" loading="lazy">
+        <div class="game-card-body">
+          <h3>No Man's Sky</h3>
+          <p>Explorando planetas e criaturas de outro mundo.</p>
+        </div>
+      </article>
+
+      <article class="game-card reveal">
+        <img src="assets/img/nms-naves.jpg" alt="Naves espaciais em No Man's Sky" loading="lazy">
+        <div class="game-card-body">
+          <h3>No Man's Sky</h3>
+          <p>Combate espacial e viagens entre galáxias.</p>
+        </div>
+      </article>
+
+      <article class="game-card reveal">
+        <img src="assets/img/rdr2-conversa.jpg" alt="Cena de diálogo em Red Dead Redemption 2" loading="lazy">
+        <div class="game-card-body">
+          <h3>Red Dead Redemption 2</h3>
+          <p>Uma das melhores histórias já contadas em um jogo.</p>
+        </div>
+      </article>
+
+      <article class="game-card reveal">
+        <img src="assets/img/rdr2-trem.jpg" alt="Perseguição de trem em Red Dead Redemption 2" loading="lazy">
+        <div class="game-card-body">
+          <h3>Red Dead Redemption 2</h3>
+          <p>Recompensa de $50 e um trem para pegar. Bang!</p>
+        </div>
+      </article>
+
+      <article class="game-card reveal">
+        <img src="assets/img/wrc-capotei.jpg" alt="Capotamento no rally em WRC" loading="lazy">
+        <div class="game-card-body">
+          <h3>WRC</h3>
+          <p>Rally é sobre velocidade — e às vezes capotar na floresta.</p>
+        </div>
+      </article>
+
+      <article class="game-card reveal">
+        <img src="assets/img/dbd-dead.jpg" alt="Tela de derrota em Dead by Daylight" loading="lazy">
+        <div class="game-card-body">
+          <h3>Dead by Daylight</h3>
+          <p>Nem sempre dá pra fugir do assassino.</p>
+        </div>
+      </article>
+
+      <article class="game-card reveal">
+        <img src="assets/img/cs2-kdr.jpg" alt="Placar final de partida em Counter-Strike 2" loading="lazy">
+        <div class="game-card-body">
+          <h3>Counter-Strike 2</h3>
+          <p>28 abates, 85% de acerto — um dia bom no CS.</p>
+        </div>
+      </article>
+
+      <article class="game-card game-card-video reveal">
+        <video src="assets/img/cs2-clip.mp4" autoplay muted loop playsinline></video>
+        <div class="game-card-body">
+          <h3>Counter-Strike 2</h3>
+          <p>Clipe de gameplay direto de uma partida real.</p>
+        </div>
+      </article>
+
+      <article class="game-card reveal">
+        <img src="assets/img/bf-trio.jpg" alt="Esquadrão avançando em Battlefield" loading="lazy">
+        <div class="game-card-body">
+          <h3>Battlefield</h3>
+          <p>O trio carregando o time inteiro nas costas.</p>
+        </div>
+      </article>
+
+      <article class="game-card reveal">
+        <img src="assets/img/bf-esquadrao.jpg" alt="Esquadrão completo em Battlefield" loading="lazy">
+        <div class="game-card-body">
+          <h3>Battlefield</h3>
+          <p>Só os brabos no pelotão.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MOMENTOS DE VERÃO (carrossel) ===== -->
+<section id="verao" class="section verao-section">
+  <div class="container">
+    <p class="eyebrow center">Fora do jogo</p>
+    <h2 class="center reveal">Momentos de verão ☀️</h2>
+    <p class="section-sub center reveal">Porque a vida não é só tela cheia de inimigos.</p>
+
+    <div class="carousel reveal" id="carousel">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="carousel-slide"><img src="assets/img/verao-1.jpg" alt="Tarde de verão na quadra com coqueiros" loading="lazy"></div>
+        <div class="carousel-slide"><img src="assets/img/verao-2.jpg" alt="Piscina e coqueiros em dia de sol" loading="lazy"></div>
+        <div class="carousel-slide"><img src="assets/img/verao-3.jpg" alt="Campo de futebol em dia ensolarado" loading="lazy"></div>
+        <div class="carousel-slide"><img src="assets/img/eu-suv.jpg" alt="Frostbr00 ao lado de uma caminhonete azul" loading="lazy"></div>
+      </div>
+      <button class="carousel-btn prev" id="prevBtn" aria-label="Anterior">‹</button>
+      <button class="carousel-btn next" id="nextBtn" aria-label="Próxima">›</button>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTATO / CTA FINAL ===== -->
+<section id="contato" class="section cta-final">
+  <div class="container center">
+    <h2 class="reveal">Bora se conectar? 🌊</h2>
+    <p class="section-sub reveal">Steam, Discord ou Instagram — escolhe o teu.</p>
+    <div class="social-buttons reveal">
+      <a class="btn btn-steam" href="https://steamcommunity.com/id/Frostbr00/" target="_blank" rel="noopener noreferrer">Steam</a>
+      <a class="btn btn-discord" href="https://discord.gg/Q8rTmxxwt4" target="_blank" rel="noopener noreferrer">Discord</a>
+      <a class="btn btn-insta" href="https://www.instagram.com/frostbr00_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year"></span> Abner Salatiel de Oliveira (Frostbr00). Todos os direitos reservados.</p>
+    <p class="footer-sub">Feito com HTML5, CSS3 e JavaScript puro — sem frameworks.</p>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
